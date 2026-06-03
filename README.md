@@ -1,58 +1,37 @@
-def get_details():
-    print("===== RESUME GENERATOR =====")
 
-    name = input("Enter Name: ")
-    phone = input("Enter Phone Number: ")
-    email = input("Enter Email: ")
-    address = input("Enter Address: ")
+📄 Resume Generator Using Python
 
-    education = input("Enter Education Details: ")
-    skills = input("Enter Skills (comma separated): ")
-    experience = input("Enter Experience: ")
+ 📌 Project Overview
+This project is a simple Resume Generator built using Python. It takes user details like name, contact, education, skills, and experience, and generates a formatted resume automatically. The resume is saved as a text file for future use.
 
-    return name, phone, email, address, education, skills, experience
+---
 
+ 🛠 Tools Used
+- Python   
+- File Handling   
 
-def create_resume(name, phone, email, address, education, skills, experience):
-    print("\n================ RESUME ================\n")
+---
 
-    print("Name:", name)
-    print("Phone:", phone)
-    print("Email:", email)
-    print("Address:", address)
+ ⚙️ How It Works
+- Take user input (personal details)
+- Format data into resume structure
+- Display resume on screen
+- Save resume as `.txt` file
 
-    print("\n--- Education ---")
-    print(education)
+---
 
-    print("\n--- Skills ---")
-    print(skills)
+📌 Features
+- Simple user input system  
+- Automatic resume formatting  
+- Saves resume as a file  
+- Beginner-friendly Python project  
 
-    print("\n--- Experience ---")
-    print(experience)
+---
 
-    print("\n========================================")
+🎯 Conclusion
+This project helps beginners understand basic Python concepts like input handling, string formatting, and file handling. It is useful for creating resumes easily.
 
+---
 
-def save_resume(name, data):
-    filename = name.replace(" ", "_") + "_resume.txt"
-    with open(filename, "w") as file:
-        file.write(data)
-
-    print(f"\n Resume saved as {filename}")
-
-
-# Main Program
-name, phone, email, address, education, skills, experience = get_details()
-
-resume_text = f"""
-Name: {name}
-Phone: {phone}
-Email: {email}
-Address: {address}
-
-Education: {education}
-Skills: {skills}
-Experience: {experience}
-"""
-
-create_resume(name, phone
+  Project Title
+Resume Generator Using Python – Simple Automated Resume Builder
